@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lê Bá Thông | IT Manager</title>
+  <meta name="description" content="Lê Bá Thông - Trưởng phòng IT, lập trình phần mềm doanh nghiệp.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="logo">LBT</a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about" data-i18n="nav.about"></a></li>
+          <li><a href="#experience" data-i18n="nav.experience"></a></li>
+          <li><a href="#projects" data-i18n="nav.projects"></a></li>
+          <li><a href="#skills" data-i18n="nav.skills"></a></li>
+          <li><a href="#education" data-i18n="nav.education"></a></li>
+          <li><a href="#contact" data-i18n="nav.contact"></a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="lang-btn" id="langBtn" aria-label="Switch language">EN</button>
+        <button class="menu-btn" id="menuBtn" aria-label="Menu">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hero-hello" data-i18n="hero.hello"></p>
+          <h1 id="profileName"></h1>
+          <p class="hero-title" id="profileTitle"></p>
+          <p class="hero-summary" id="profileSummary"></p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary" data-i18n="hero.viewProjects"></a>
+            <a href="assets/cv.pdf" class="btn btn-outline" id="cvLink" download data-i18n="hero.downloadCv"></a>
+          </div>
+        </div>
+        <div class="hero-avatar">
+          <img src="assets/avatar.jpg" alt="Lê Bá Thông" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'avatar-fallback',textContent:'LBT'}))">
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="nav.about"></h2>
+        <div class="about-grid">
+          <div id="aboutText"></div>
+          <ul class="facts" id="facts"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section alt">
+      <div class="container">
+        <h2 class="section-title" data-i18n="nav.experience"></h2>
+        <div class="timeline" id="experienceList"></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="nav.projects"></h2>
+        <div class="cards" id="projectList"></div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section alt">
+      <div class="container">
+        <h2 class="section-title" data-i18n="nav.skills"></h2>
+        <div class="skills-grid" id="skillList"></div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="nav.education"></h2>
+        <div class="timeline" id="educationList"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section alt">
+      <div class="container contact">
+        <h2 class="section-title" data-i18n="nav.contact"></h2>
+        <p data-i18n="contact.text"></p>
+        <ul class="contact-list" id="contactList"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Lê Bá Thông · lebathong.cv</p>
+    </div>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
